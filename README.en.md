@@ -2,7 +2,7 @@
 
 <h1 align="center">cody-talk-craft</h1>
 <p align="center"><strong>Edit a talking-head video from your script and footage. Keep the captions and three audio tracks separate.</strong></p>
-<p align="center"><a href="./README.md">中文</a> · <strong>English</strong> · <a href="./LICENSE">Noncommercial study and research only</a></p>
+<p align="center"><a href="./README.md">中文</a> · <strong>English</strong> · <a href="./LICENSE">PolyForm Noncommercial 1.0.0</a></p>
 <p align="center"><a href="#about">Overview</a> · <a href="#install">Install</a> · <a href="#start">Quick start</a> · <a href="#outputs">Exports</a> · <a href="#privacy">Costs and privacy</a> · <a href="#limits">Limits</a> · <a href="#test">Tests and feedback</a></p>
 
 <h2 id="about">Start with a storyboard</h2>
@@ -99,6 +99,6 @@ Look for `PASS long mode` at the end. Billing and failure responses are simulate
 
 <h2 id="license">License</h2>
 
-You may install, run and privately experiment with this project for noncommercial study and research only. Get prior written authorization from the author before sharing or mirroring the project, distributing modifications, reusing code or Skill instructions in another project, or using it commercially, including client work, ads and monetized videos.
+This project uses [PolyForm Noncommercial 1.0.0](./LICENSE). You may use, modify, reuse and distribute it for noncommercial purposes under its terms. When sharing any part of the software, give recipients the license text or its [official URL](https://polyformproject.org/licenses/noncommercial/1.0.0) and all lines beginning with `Required Notice:` in [NOTICE](./NOTICE).
 
-See the [full license](./LICENSE) and [copyright notice](./NOTICE). Follow the [permission request instructions](./CONTRIBUTING.md) to apply through GitHub.
+For commercial uses outside the license’s permitted purposes, [request separate authorization](./CONTRIBUTING.md).

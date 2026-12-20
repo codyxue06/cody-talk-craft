@@ -1,12 +1,12 @@
 ---
 name: cody-talk-craft
-license: LicenseRef-Cody-Talk-Craft-Study-Research-1.0
+license: PolyForm-Noncommercial-1.0.0
 description: Turn a script and authorized media into a captioned talking-head video and separate audio tracks. 从口播稿制作口播视频。将口播稿拆成分镜，用已有出镜片段、授权配音、动态讲解卡、背景音和字幕离线合成长片，导出带字幕 MP4 与剪映分轨素材。也支持单镜头 Flow 短片。
 ---
 
 # cody-talk-craft
 
-[仅限非商业学习与研究 / Noncommercial study and research only](./LICENSE) · [版权声明 / Copyright notice](./NOTICE)
+[PolyForm Noncommercial 1.0.0](./LICENSE) · [版权声明 / Copyright notice](./NOTICE)
 
 先读口播稿，保留作者原意。多镜头或已有分镜走长片模式。只试一句时选一句出镜，其余内容整理成一张卡和旁白，走短片模式。纯剪辑不需要 gflow。
 

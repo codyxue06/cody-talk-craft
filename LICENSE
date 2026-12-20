@@ -1,64 +1,131 @@
-cody-talk-craft 非商业学习研究许可 1.0
-Copyright (c) 2026 cody-talk-craft contributors
+# PolyForm Noncommercial License 1.0.0
 
-1. 许可范围
-本许可适用于本项目的原创代码、Skill 指令、文档、示例及图形。
-仅为非商业学习或研究，你可以下载、安装、运行本项目，并在本地
-保留必要副本、私下修改和测试。请保留版权声明和本许可。
+<https://polyformproject.org/licenses/noncommercial/1.0.0>
 
-2. 另行授权
-除上述许可外，其他用途均须事先取得本项目作者的书面授权，包括：
-- 转发、镜像、再发布、分发或再许可本项目的全部或部分内容，包括修改版。
-- 将本项目的代码、脚本或 Skill 指令复制、移植或集成到其他项目、产品或服务中，
-  即使免费提供或仅供内部使用。
-- 将本项目或修改版用于任何商业项目，包括客户交付、企业生产、收费服务、
-  广告制作、带货或制作变现视频。
+## Acceptance
 
-3. 权利边界
-本许可不限制适用法律保障的权利，也不改变 GitHub 服务条款已授予的
-平台内查看和派生仓库等权限。第三方材料遵循各自条款。作者不因你使用
-本项目而主张拥有你的素材或输出。商业用途限制适用于使用本项目的行为。
-未明确授予的权利均予保留。
+In order to get any license under these terms, you must agree
+to them as both strict obligations and conditions to all
+your licenses.
 
-4. 申请与免责
-请在 https://github.com/codyxue06/cody-talk-craft/issues 提出授权申请。
-提交申请或未收到回复均不代表获得许可。项目按现状提供，在适用法律允许的
-范围内不提供保证，作者不对因使用本项目产生的损失承担责任。
+## Copyright License
 
----
+The licensor grants you a copyright license for the
+software to do everything you might do with the software
+that would otherwise infringe the licensor's copyright
+in it for any permitted purpose.  However, you may
+only distribute the software according to [Distribution
+License](#distribution-license) and make changes or new works
+based on the software according to [Changes and New Works
+License](#changes-and-new-works-license).
 
-cody-talk-craft Noncommercial Study and Research License 1.0
-Copyright (c) 2026 cody-talk-craft contributors
+## Distribution License
 
-1. Permission
-This license covers the project's original code, Skill instructions,
-documentation, examples and artwork. Solely for noncommercial study or
-research, you may download, install and run the project, keep necessary
-local copies, and privately modify and test it. Retain the copyright
-notice and this license.
+The licensor grants you an additional copyright license
+to distribute copies of the software.  Your license
+to distribute covers distributing the software with
+changes and new works permitted by [Changes and New Works
+License](#changes-and-new-works-license).
 
-2. Separate authorization
-All other uses require prior written permission from the project author.
-These include:
-- Sharing, mirroring, republishing, distributing or sublicensing any part
-  of the project, including modified versions.
-- Copying, porting or integrating code, scripts or Skill instructions into
-  another project, product or service, even if free or for internal use.
-- Using the project or a modified version for any commercial project,
-  including client work, business production, paid services, advertising,
-  product promotion or the creation of monetized videos.
+## Notices
 
-3. Scope of rights
-This license does not restrict rights protected by applicable law or
-alter platform rights already granted under GitHub's Terms of Service,
-including viewing and forking on GitHub. Third-party materials remain
-subject to their own terms. The author claims no ownership of your inputs
-or outputs merely because you use this project. The commercial restriction
-applies to your use of the project. All rights not expressly granted are
-reserved.
+You must ensure that anyone who gets a copy of any part of
+the software from you also gets a copy of these terms or the
+URL for them above, as well as copies of any plain-text lines
+beginning with `Required Notice:` that the licensor provided
+with the software.  For example:
 
-4. Requests and disclaimer
-Request permission at https://github.com/codyxue06/cody-talk-craft/issues.
-Neither a request nor silence grants permission. The project is provided
-as is, without warranties or liability for losses arising from its use,
-to the extent permitted by applicable law.
+> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+
+## Changes and New Works License
+
+The licensor grants you an additional copyright license to
+make changes and new works based on the software for any
+permitted purpose.
+
+## Patent License
+
+The licensor grants you a patent license for the software that
+covers patent claims the licensor can license, or becomes able
+to license, that you would infringe by using the software.
+
+## Noncommercial Purposes
+
+Any noncommercial purpose is a permitted purpose.
+
+## Personal Uses
+
+Personal use for research, experiment, and testing for
+the benefit of public knowledge, personal study, private
+entertainment, hobby projects, amateur pursuits, or religious
+observance, without any anticipated commercial application,
+is use for a permitted purpose.
+
+## Noncommercial Organizations
+
+Use by any charitable organization, educational institution,
+public research organization, public safety or health
+organization, environmental protection organization,
+or government institution is use for a permitted purpose
+regardless of the source of funding or obligations resulting
+from the funding.
+
+## Fair Use
+
+You may have "fair use" rights for the software under the
+law. These terms do not limit them.
+
+## No Other Rights
+
+These terms do not allow you to sublicense or transfer any of
+your licenses to anyone else, or prevent the licensor from
+granting licenses to anyone else.  These terms do not imply
+any other licenses.
+
+## Patent Defense
+
+If you make any written claim that the software infringes or
+contributes to infringement of any patent, your patent license
+for the software granted under these terms ends immediately. If
+your company makes such a claim, your patent license ends
+immediately for work on behalf of your company.
+
+## Violations
+
+The first time you are notified in writing that you have
+violated any of these terms, or done anything with the software
+not covered by your licenses, your licenses can nonetheless
+continue if you come into full compliance with these terms,
+and take practical steps to correct past violations, within
+32 days of receiving notice.  Otherwise, all your licenses
+end immediately.
+
+## No Liability
+
+***As far as the law allows, the software comes as is, without
+any warranty or condition, and the licensor will not be liable
+to you for any damages arising out of these terms or the use
+or nature of the software, under any kind of legal claim.***
+
+## Definitions
+
+The **licensor** is the individual or entity offering these
+terms, and the **software** is the software the licensor makes
+available under these terms.
+
+**You** refers to the individual or entity agreeing to these
+terms.
+
+**Your company** is any legal entity, sole proprietorship,
+or other kind of organization that you work for, plus all
+organizations that have control over, are under the control of,
+or are under common control with that organization.  **Control**
+means ownership of substantially all the assets of an entity,
+or the power to direct its management and policies by vote,
+contract, or otherwise.  Control can be direct or indirect.
+
+**Your licenses** are all the licenses granted to you for the
+software under these terms.
+
+**Use** means anything you do with the software requiring one
+of your licenses.

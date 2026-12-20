@@ -2,7 +2,7 @@
 
 <h1 align="center">cody-talk-craft</h1>
 <p align="center"><strong>把口播稿和已有素材剪成带字幕的视频，保留三条独立音轨。</strong></p>
-<p align="center"><strong>中文</strong> · <a href="./README.en.md">English</a> · <a href="./LICENSE">仅限非商业学习与研究</a></p>
+<p align="center"><strong>中文</strong> · <a href="./README.en.md">English</a> · <a href="./LICENSE">PolyForm Noncommercial 1.0.0</a></p>
 <p align="center"><a href="#about">功能</a> · <a href="#install">安装</a> · <a href="#start">上手</a> · <a href="#outputs">导出</a> · <a href="#privacy">费用与隐私</a> · <a href="#limits">限制</a> · <a href="#test">测试与反馈</a></p>
 
 <h2 id="about">从分镜开始</h2>
@@ -99,6 +99,6 @@ uv run --offline --no-project --python 3.12 --with pillow==13.0.0 --with pyJianY
 
 <h2 id="license">许可证</h2>
 
-仅限非商业学习与研究。你可以在本地安装、运行和私下实验。未经作者事先书面授权，不得转发或镜像项目、分发修改版、将代码或 Skill 指令复用到其他项目，或用于客户交付、广告、变现视频等商业项目。
+本项目采用 [PolyForm Noncommercial 1.0.0](./LICENSE)。你可以按协议为非商业目的使用、修改、复用和分发本项目。分发全部或部分代码时，请向接收者提供协议全文或[官方链接](https://polyformproject.org/licenses/noncommercial/1.0.0)，并附上 [NOTICE](./NOTICE) 中以 `Required Notice:` 开头的声明。
 
-详见[许可全文](./LICENSE)和[版权声明](./NOTICE)。如需其他用途，请按[授权申请说明](./CONTRIBUTING.md)在 GitHub 提出申请。
+超出许可范围的商业用途需要另行授权。请参阅[商业授权申请说明](./CONTRIBUTING.md)。

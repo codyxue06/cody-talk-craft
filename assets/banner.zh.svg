@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" xml:lang="zh-CN" role="img" aria-labelledby="title desc">
+  <title id="title">cody-talk-craft · 口播视频制作</title>
+  <desc id="desc">麦克风和多轨时间线展示了口播视频的录音与剪辑。</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1.8" fill="#c6e0ed"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="32" fill="#e7f5ff"/>
+  <rect width="1200" height="360" rx="32" fill="url(#grid)"/>
+  <g fill="#482f2a" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <path d="M470 207Q554 193 658 199" fill="none" stroke="#ffcf72" stroke-width="19" stroke-linecap="round"/>
+    <text x="60" y="195" font-size="92" font-weight="bold" letter-spacing="-3">cody-talk-craft</text>
+    <text x="65" y="264" font-size="37">从口播稿到成片，音轨独立可调。</text>
+  </g>
+  <g stroke="#513732" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(69 66)" fill="none">
+      <circle cx="11" cy="13" r="11" fill="#ff907d"/>
+      <path d="M42 10v6m11-14v22m11-28v34m11-22v10m11-16v22m11-14v6"/>
+    </g>
+    <!-- Paper timeline -->
+    <g transform="translate(809 85) rotate(5 150 95)">
+      <rect x="7" y="11" width="306" height="185" rx="23" fill="#98cbe1" stroke="none"/>
+      <rect width="306" height="185" rx="23" fill="#fffdf4"/>
+      <path d="M22 27h261M44 27v8m32-8v8m32-8v8m32-8v8m32-8v8m32-8v8m32-8v8m32-8v8" stroke-width="3"/>
+      <g stroke-width="4">
+        <rect x="22" y="51" width="101" height="58" rx="9" fill="#ffdf89"/>
+        <rect x="132" y="51" width="68" height="58" rx="9" fill="#ffc2bc"/>
+        <rect x="209" y="51" width="74" height="58" rx="9" fill="#b3dafc"/>
+        <path d="M155 66v28l25-14z" fill="#fffaf0"/>
+        <path d="M227 72h37m-37 14h21" fill="none"/>
+        <rect x="22" y="120" width="261" height="43" rx="9" fill="#9ee2cb"/>
+        <path d="M108 137v9m12-13v17m12-21v25m12-16v7m12-14v21m12-17v13m12-8v3m12-13v23m12-17v11m12-16v21m12-14v7m12-16v25m12-18v11m12-9v7" fill="none"/>
+      </g>
+      <path d="M204 34v138" stroke="#d05142" stroke-width="4"/>
+      <path d="M193 17h22v14l-11 10-11-10z" fill="#d05142" stroke="none"/>
+    </g>
+    <!-- Studio microphone -->
+    <g transform="translate(822 191) rotate(-12)" fill="#fff9e8">
+      <path d="M-8 61h16v31h-16z"/>
+      <rect x="-42" y="87" width="84" height="16" rx="8"/>
+      <path d="M-62-8v10a62 62 0 0 0 124 0v-10h-13v10a49 49 0 0 1-98 0v-10z"/>
+      <rect x="-39" y="-82" width="78" height="121" rx="39" fill="#ff9e91"/>
+      <path d="M-27-50q3-14 18-19" stroke="#fff1d5" stroke-width="7" fill="none"/>
+      <path d="M-39-32h17m-17 16h17M39-32H22m17 16H22"/>
+      <circle cy="10" r="7" fill="#fff4bc"/>
+    </g>
+    <path d="M790 90l-17-23m34 15 1-32m-34 55-24-7" fill="none"/>
+    <path d="M1110 36q3 29 30 30-27 4-30 30-4-26-30-30 26-1 30-30z" fill="#ffda78" stroke-width="4"/>
+  </g>
+</svg>

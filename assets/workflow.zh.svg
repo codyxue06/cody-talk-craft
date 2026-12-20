@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" xml:lang="zh-CN" role="img" aria-labelledby="title desc">
+  <title id="title">本地口播视频制作流程</title>
+  <desc id="desc">按分镜在本地合成视频和配音，导出成片、无声画面、三条独立音轨和字幕。</desc>
+  <rect width="1200" height="400" rx="32" fill="#f0f9ff"/>
+  <g fill="#fffdf4" stroke="#513732" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Shot list and source footage -->
+    <g transform="translate(91 57) rotate(-8 75 79)">
+      <rect x="6" y="7" width="142" height="166" rx="15" fill="#bfdfef" stroke="none"/>
+      <rect width="142" height="166" rx="15"/>
+      <rect x="30" y="-10" width="82" height="25" rx="9" fill="#ffc1b8"/>
+      <path d="M19 44l7 7 13-17m-20 43 7 7 13-17m-20 43 7 7 13-17" fill="none"/>
+      <path d="M57 43h60M57 76h49m-49 33h61" stroke-width="6"/>
+    </g>
+    <g transform="translate(161 122) rotate(6)">
+      <rect width="130" height="97" rx="15" fill="#ffdc80"/>
+      <path d="M52 29v39l34-20z"/>
+    </g>
+    <!-- Timeline -->
+    <g transform="translate(441 48)">
+      <rect x="6" y="8" width="220" height="183" rx="20" stroke="none" fill="#bfdfef"/>
+      <rect width="220" height="183" rx="20"/>
+      <rect x="18" y="26" width="68" height="65" rx="9" fill="#ffdc80"/>
+      <rect x="98" y="26" width="104" height="65" rx="9" fill="#b9dbff"/>
+      <path d="M42 43v31l26-16zM120 49h60m-60 18h40"/>
+      <rect x="18" y="104" width="184" height="54" rx="9" fill="#9ee2cb"/>
+      <path d="M37 127v8m12-15v22m12-28v34m12-24v14m12-9v4m12-12v20m12-26v32m12-22v12m12-15v18m12-25v32m12-21v10m12-18v26m12-20v14" stroke-width="4"/>
+      <path d="M92 15v154" stroke="#dc5643" stroke-width="4"/>
+      <path d="M80 1h24v11L92 24 80 12z" stroke="none" fill="#dc5643"/>
+    </g>
+    <!-- Finished video and five export files -->
+    <g transform="translate(834 35)">
+      <rect width="310" height="92" rx="19" fill="#ffdf8e"/>
+      <path d="M31 22v48l43-24z"/>
+      <rect y="117" width="310" height="208" rx="19"/>
+      <g stroke-width="4">
+        <rect x="21" y="146" width="56" height="40" rx="6" fill="#b9dbff"/>
+        <path d="M43 155v22l18-11z" fill="#513732"/>
+        <path d="M27 232v4m11-15v26m11-35v44m11-31v18m11-24v30" stroke="#388572" stroke-width="7"/>
+        <rect x="21" y="278" width="56" height="31" rx="6" fill="#ffc1b8"/>
+        <path d="M32 290h34m-34 9h20"/>
+      </g>
+    </g>
+    <path d="M319 138q40-10 83 0m-20-21 20 21-25 16M700 138h39q16 0 16-17V98q0-17 19-17h31l-18-18m18 18-18 18M755 121v99q0 17 18 17h32l-18-18m18 18-18 18" fill="none" stroke-width="7"/>
+  </g>
+  <g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#482f2a" font-size="40" font-weight="bold">
+    <g text-anchor="middle">
+      <text x="183" y="306">准备素材</text>
+      <text x="552" y="306">本地合成</text>
+      <g font-size="32" font-weight="normal">
+        <text x="183" y="353">视频与分镜</text>
+        <text x="552" y="353">剪辑与混音</text>
+      </g>
+    </g>
+    <text x="935" y="95">最终成片</text>
+    <g font-size="36">
+      <text x="935" y="214">画面 × 1</text>
+      <text x="935" y="281">音轨 × 3</text>
+      <text x="935" y="341">字幕 × 1</text>
+    </g>
+  </g>
+</svg>

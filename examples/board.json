@@ -1,0 +1,19 @@
+{
+  "background": "music.wav",
+  "background_gain": 0.1,
+  "scenes": [
+    {
+      "role": "on-camera", "video": "opening.mp4", "in": 0.25, "duration": 3,
+      "cues": [[0.1, 2.8, "为什么结尾总听不清？"]]
+    },
+    {
+      "role": "narration", "audio": "voice.wav", "duration": 5,
+      "card": ["给最后一句留点空间", "调低背景音乐", "听清句尾再切镜头"],
+      "cues": [[0, 2, "调低背景音乐，"], [2, 4.8, "听清句尾再切镜头。"]]
+    },
+    {
+      "role": "on-camera", "video": "closing.mp4", "duration": 3,
+      "cues": [[0, 2.9, "试试用手机外放听一遍。"]]
+    }
+  ]
+}
